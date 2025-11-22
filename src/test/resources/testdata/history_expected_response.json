@@ -1,0 +1,11 @@
+[
+  {
+    "firstOperand": "10",
+    "firstOperandRadix": 10,
+    "secondOperand": "10",
+    "secondOperandRadix": 10,
+    "operation": "+",
+    "result": "20",
+    "calculationTimestamp": "2025-10-17T10:00:02"
+  }
+]

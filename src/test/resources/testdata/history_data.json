@@ -1,0 +1,29 @@
+[
+  {
+    "firstOperand": "1",
+    "firstOperandRadix": 10,
+    "secondOperand": "1",
+    "secondOperandRadix": 10,
+    "operation": "+",
+    "result": "2",
+    "calculationTimestamp": "2025-10-17T09:59:59"
+  },
+  {
+    "firstOperand": "5",
+    "firstOperandRadix": 10,
+    "secondOperand": "2",
+    "secondOperandRadix": 10,
+    "operation": "-",
+    "result": "3",
+    "calculationTimestamp": "2025-10-17T10:00:01"
+  },
+  {
+    "firstOperand": "10",
+    "firstOperandRadix": 10,
+    "secondOperand": "10",
+    "secondOperandRadix": 10,
+    "operation": "+",
+    "result": "20",
+    "calculationTimestamp": "2025-10-17T10:00:02"
+  }
+]

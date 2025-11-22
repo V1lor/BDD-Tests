@@ -1,0 +1,7 @@
+{
+  "numA": "a",
+  "radixA": 16,
+  "numB": "5",
+  "radixB": 10,
+  "operation": "+"
+}
